@@ -24,7 +24,7 @@
 
 ## 📚 Education
 
-- MBA in Data Engineering – FIAP (2025–current)
+- MBA in Data Engineering – FIAP (2026–current)
 - Systems Analysis and Development – Impacta Tecnologia (2023–2025)
 - History – Universidade de São Paulo (incomplete)
 
